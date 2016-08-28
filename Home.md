@@ -15,3 +15,5 @@ The application shows statistics for each method:
 * avg call time
 * calls count 
 * id of the max call
+
+Extremely large files are operated using line-by-line reading (works slowly).
